@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="الراوي الذكي - استوديو التعليق الصوتي العربي">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/styles.css">
+  <title>الراوي الذكي | استوديو التعليق الصوتي</title>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><div class="brand-icon">🎙</div><div><h1>الراوي الذكي</h1><p>استوديو التعليق الصوتي العربي</p></div></div>
+  <span class="badge">AI VOICE STUDIO</span>
+</header>
+<main>
+  <section class="hero">
+    <div class="eyebrow">صوت قصتك… كما تستحق أن تُروى</div>
+    <h2>حوّل نصك إلى <span>تعليق وثائقي</span> احترافي</h2>
+    <p>أدخل النص، اختر أسلوب الإلقاء، ثم أنشئ ملفاً صوتياً قابلاً للاستماع والتنزيل.</p>
+  </section>
+
+  <section class="panel">
+    <div class="section-head"><div><span class="step">01</span><h3>النص المراد روايته</h3></div><span id="counter">0 / 5,000</span></div>
+    <textarea id="script" maxlength="5000" placeholder="اكتب قصتك أو الصق النص العربي هنا...&#10;&#10;مثال: في أعماق التاريخ، بدأت حكاية مدينةٍ غيّرت ملامح المنطقة..."></textarea>
+    <div class="text-tools">
+      <button class="subtle" id="sampleBtn">إضافة نص تجريبي</button>
+      <button class="subtle" id="clearBtn">مسح النص</button>
+    </div>
+    <div class="section-head settings-title"><div><span class="step">02</span><h3>إعدادات التعليق</h3></div></div>
+    <div class="grid">
+      <label>أسلوب الإلقاء
+        <select id="style">
+          <option value="documentary">وثائقي رصين</option>
+          <option value="story">قصصي مؤثر</option>
+          <option value="news">إخباري واضح</option>
+          <option value="history">تاريخي ملحمي</option>
+          <option value="calm">هادئ وتأملي</option>
+        </select>
+      </label>
+      <label>ثبات الصوت
+        <select id="stability"><option value="0.55">طبيعي ومتوازن</option><option value="0.72">ثابت وهادئ</option><option value="0.38">تعبيري أكثر</option></select>
+      </label>
+      <label>وضوح النطق
+        <select id="similarity"><option value="0.78">مرتفع</option><option value="0.9">مرتفع جداً</option><option value="0.65">مرن</option></select>
+      </label>
+      <label>تعزيز المتحدث
+        <select id="boost"><option value="true">تشغيل</option><option value="false">إيقاف</option></select>
+      </label>
+    </div>
+    <div class="notice">جودة الصوت تعتمد على الصوت العربي الذي تختاره في حساب مزود الخدمة. للحصول على أفضل نتيجة، استخدم صوتاً عربياً احترافياً يدعم الفصحى.</div>
+    <button class="primary" id="generateBtn"><span>✦</span> إنشاء التعليق الصوتي</button>
+    <p class="status" id="status" role="status"></p>
+  </section>
+
+  <section class="panel result" id="result" hidden>
+    <div class="section-head"><div><span class="step">03</span><h3>النتيجة الصوتية</h3></div><span class="ready">● جاهز</span></div>
+    <audio id="audio" controls></audio>
+    <a class="download" id="download" download="raawi-documentary.mp3">⬇ تنزيل الملف الصوتي MP3</a>
+  </section>
+
+  <footer>الراوي الذكي · إصدار تجريبي أولي <span>صُنع لصنّاع القصص والمحتوى</span></footer>
+</main>
+<script src="/app.js"></script>
+</body></html>
