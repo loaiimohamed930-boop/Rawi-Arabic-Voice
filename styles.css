@@ -1,0 +1,167 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #101827;
+  color: #f1f5f9;
+  font-family: Arial, sans-serif;
+  direction: rtl;
+  line-height: 1.8;
+}
+
+.top {
+  padding: 22px;
+  background: #172338;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #334155;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-icon {
+  font-size: 35px;
+}
+
+h1, h2, h3, p {
+  margin-top: 5px;
+}
+
+.badge, .step {
+  color: #38bdf8;
+}
+
+main {
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 15px;
+}
+
+.hero {
+  text-align: center;
+  padding: 30px 10px;
+}
+
+.hero h2 span {
+  color: #38bdf8;
+}
+
+.panel {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 18px;
+  padding: 22px;
+  margin-bottom: 22px;
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 180px;
+  padding: 15px;
+  border-radius: 12px;
+  background: #0f172a;
+  color: white;
+  border: 1px solid #475569;
+  font-size: 17px;
+  direction: rtl;
+}
+
+button, select {
+  padding: 12px;
+  border-radius: 9px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+select {
+  background: #0f172a;
+  color: white;
+  border: 1px solid #475569;
+}
+
+button {
+  margin: 8px 3px;
+}
+
+.primary {
+  width: 100%;
+  background: #0284c7;
+  color: white;
+  font-size: 18px;
+  padding: 16px;
+  margin-top: 20px;
+}
+
+.subtle {
+  background: #334155;
+  color: white;
+}
+
+.notice {
+  background: #172554;
+  padding: 12px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+.status {
+  text-align: center;
+}
+
+audio {
+  width: 100%;
+  margin-top: 15px;
+}
+
+.download {
+  display: block;
+  color: #38bdf8;
+  margin-top: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #94a3b8;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .badge {
+    display: none;
+  }
+}
